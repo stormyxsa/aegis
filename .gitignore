@@ -1,0 +1,15 @@
+# Python junk
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+venv/
+ENV/
+
+# Model & Data (Optional: if the model file is massive, but yours is likely fine)
+# model.json
+# uci_data.csv
+
+# OS junk
+.DS_Store
+Thumbs.db

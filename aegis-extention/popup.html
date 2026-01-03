@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    body { width: 300px; font-family: 'Segoe UI', sans-serif; padding: 15px; }
+    .btn { background: #007bff; color: white; border: none; padding: 10px; width: 100%; cursor: pointer; border-radius: 5px; }
+    #result { margin-top: 15px; padding: 10px; border-radius: 5px; display: none; }
+    .PHISHING { background: #ffebee; color: #c62828; border: 1px solid #ef9a9a; }
+    .LEGITIMATE { background: #e8f5e9; color: #2e7d32; border: 1px solid #a5d6a7; }
+    .flag { font-size: 0.8em; margin-top: 5px; }
+  </style>
+</head>
+<body>
+  <h3>Phishing-WDS</h3>
+  <button id="scanBtn" class="btn">Scan Current Tab</button>
+  <div id="result">
+    <strong id="verdict"></strong>
+    <div id="confidence"></div>
+    <div id="flags" class="flag"></div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
